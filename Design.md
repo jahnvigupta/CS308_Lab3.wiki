@@ -1,18 +1,12 @@
 ## Introduction
     
-1. ### Project Overview
+`File-Inspector` is a Graphical User Interface Driven Tool/Application that can be used to obtain statistical data about the words and the sentences of an ASCII file which will be provided by the user as input. The Statistical Data include the number of sentences, number of words, number of newlines, most and least frequently occurring word. The tool can also plot a histogram denoting the frequency of the words in the file.
 
-    `File-Inspector` is a Graphical User Interface Driven Tool/Application that can be used to obtain statistical data about the words and the sentences of an ASCII file which will be provided by the user as input. The Statistical Data include the number of sentences, number of words, number of newlines, most and least frequently occurring word. The tool can also plot a histogram denoting the frequency of the words in the file.
-    
-    The user can provide another file containing a list of keywords and `File-Inspector` can show all the occurrences of the sentences in the input file containing those keywords.
+The user can provide another file containing a list of keywords and `File-Inspector` can show all the occurrences of the sentences in the input file containing those keywords.
 
-2. ### Scope of the document
-    
-    This document describes the implementation details of the File Inspector Tool. It will also serve as a User Manual since it explains User Interface, buttons, and associated operations they can perform using this tool.
+This document describes the implementation details of the File Inspector Tool. It will also serve as a User Manual since it explains User Interface, buttons, and associated operations they can perform using this tool.
 
-3. ### Environment
-    
-    The project is completely based on the python programming language.
+# # # ## # # The project is completely based on the python programming language.
 
 ## Design Overview
 
