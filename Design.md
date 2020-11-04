@@ -29,13 +29,45 @@ The project is completely based on the python programming language.
 
     The user should be able to dynamically change the file, i.e. the user may update the file, save it and close the editor. The tool must provide an option to fetch the new statistical data.
     
+## Detailed Design
 
-2. **Decomposition Description**
+1. ### Architecture
 
     ![piysuh](https://user-images.githubusercontent.com/43112419/97027559-8665a800-1578-11eb-87aa-33d9f192f992.png)
 
+    1. ### Components
 
-3. **Technologies and Dependencies**
+    * **Input Module (Loading the data)**  : First we load our data into a pandas dataframe , which makes the data readable and presentable and will help in data manipulations.
+
+    * **Processing Module** : We analysed our data by plotting different types of graphs so as to visualize variation and to show relationships between variables.
+
+    * **Output Module** : The results show the acquired useful and usable information we got after analysing the data.
+
+2. ### Algorithms and Data Structures
+
+    The project uses the following data structures:
+ 
+    1. **Array** : We used arrays so as to contain all the required words from the file.
+
+        Below are some advantages of the array:
+        * In an array, accessing an element is very easy by using the index number in O(1) time.
+        * The search process can be applied to an array easily O(n) time.
+        * For any reason a user wishes to store multiple values of similar type then the Array can be used and utilized efficiently.
+
+        **Alternatives / different tradeoff** : We can use linked lists or vectors in place of arrays which are more useful from memory allocation point of view.
+
+    2. **Map** : We used maps to store the words so as to find out the most and the least frequent words.
+    
+        * map is a fairly well-rounded dictionary-type container that provides several advantages over std:list (linked lists) and std:vector (arrays).
+    
+        * Lookup Time : A map lets you maintain reasonable lookup performance (O(log(n))), but only takes up 2 spots to store the memory. A map also lets you lookup on any type that defines a < operator or specifies to the map through a template argument how to compare keys. So you can have a reasonable lookup on maps of strings -> another value. 
+
+        **Alternatives / different tradeoffs** : 
+        * multimap is like map but allows the keys to be not unique
+        * unordered_map is a map that does not store items in order, but can provide better lookup performance if a good hash function is provided
+
+
+3. ### Technologies and Dependencies
 
     The project solely uses `Python` language for scripting.
 
@@ -49,26 +81,4 @@ The project is completely based on the python programming language.
 
     * NumPy: A Python library that provides efficient operations, especially with arrays. We have used this library to store the list of words and find a unique set of elements from them.
 
-
-## User Interface
-
-![rsz_1whatsapp_image_2020-10-22_at_103004_pm](https://user-images.githubusercontent.com/43112419/97032278-30483300-157f-11eb-9e9a-1150a038b024.jpg)
-
-
-![rsz_whatsapp_image_2020-10-22_at_103004_pm](https://user-images.githubusercontent.com/43112419/97032207-11e23780-157f-11eb-90bf-89254597bc6a.jpg)
-
-
-## References
-
-[1] [Tkinter Official Documentation](https://docs.python.org/3/library/tkinter.html)
-<br>
-[2] [Guide to GUI Programming](https://realpython.com/python-gui-tkinter/)
-<br>
-[3] [Tutorial to write Design Document](https://www.sampletemplates.com/business-templates/design-document.html)
-<br>
-[4] [Padmanabhan Sir Data Adder](https://github.com/padmanrajan/DataAdder)
-<br>
-[5] [Padmanabhan Sir Data Adder-Wiki](https://github.com/padmanrajan/DataAdder/wiki)
-<br>
-[6] [Github Wiki Pages Offical Documentation](https://docs.github.com/en/free-pro-team@latest/github/building-a-strong-community/about-wikis)
-<br>
+___
