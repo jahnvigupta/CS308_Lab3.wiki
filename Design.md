@@ -6,7 +6,7 @@ The user can provide another file containing a list of keywords and `File-Inspec
 
 This document describes the implementation details of the File Inspector Tool. It will also serve as a User Manual since it explains User Interface, buttons, and associated operations they can perform using this tool.
 
-# # # ## # # The project is completely based on the python programming language.
+The project is completely based on the python programming language.
 
 ## Design Overview
 
