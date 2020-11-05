@@ -1,11 +1,3 @@
-1) sudo mount -t 9p -o trans=virtio /vm ~/vm
-
-2) sudo lcov --zerocounters
-3) ./stress-ng --dev 1 -t 1
-4) sudo lcov -c -o kernel.info
-5) sudo genhtml -o html kernel.info
-
-
 ## Introduction
     
 `File-Inspector` is a Graphical User Interface Driven Tool/Application that can be used to obtain statistical data about the words and the sentences of an ASCII file which will be provided by the user as input. The Statistical Data include the number of sentences, number of words, number of newlines, most and least frequently occurring word. The tool can also plot a histogram denoting the frequency of the words in the file.
