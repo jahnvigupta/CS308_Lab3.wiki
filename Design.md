@@ -1,3 +1,11 @@
+1) sudo mount -t 9p -o trans=virtio /vm ~/vm
+
+2) sudo lcov --zerocounters
+3) ./stress-ng --dev 1 -t 1
+4) sudo lcov -c -o kernel.info
+5) sudo genhtml -o html kernel.info
+
+
 ## Introduction
     
 `File-Inspector` is a Graphical User Interface Driven Tool/Application that can be used to obtain statistical data about the words and the sentences of an ASCII file which will be provided by the user as input. The Statistical Data include the number of sentences, number of words, number of newlines, most and least frequently occurring word. The tool can also plot a histogram denoting the frequency of the words in the file.
@@ -8,27 +16,25 @@ This document describes the implementation details of the File Inspector Tool. I
 
 The project is completely based on the python programming language.
 
-## Design Overview
+## Introduction
 
-1. <h3 id="desc">Description of Problem</h3>
+1. ### Design Overview
+    `File Inspector` is a solely `Python` based Graphical User Interface (GUI) driven File Analysing Tool. It uses tkinter library to render the GUI. It also uses pandas and matplotlib to manipulate the data and plot histograms respectively. Data Structures like Map are used for efficient searching and reducing time overhead, making the project scalable for larger files. No Database is used by the tool.
 
-    The tool is expected to provide an option for the user to navigate and choose any ASCII file on his system and allow him to obtain statistical data about the words and the sentences of the same.
+2. ### Intended Audience
+    This document is intended for the software developers and designers. Dr. Padmanabhan Rajan, the client for the software may also read the document.
 
-    The statistical information to be generated includes -
-
-    * Number of words
-    * Number of sentences
-    * Number of newlines
-    * Histogram for word frequency
-    * Most frequently occurring words
-    * Least frequently occurring words
-
-    The tool should also provide a button to navigate and select another file containing a list of keywords. The tool should show all the occurrences of the sentences in the input file containing those keywords.
-
-    **Important Consideration**
-
-    The user should be able to dynamically change the file, i.e. the user may update the file, save it and close the editor. The tool must provide an option to fetch the new statistical data.
+3. ### Referances
+    [1] [Tkinter Official Documentation](https://docs.python.org/3/library/tkinter.html)
+    <br>
+    [2] [Guide to GUI Programming](https://realpython.com/python-gui-tkinter/)
+    <br>
+    [3] [File Analyser Tools](https://www.manageengine.com/data-security/file-analysis/file-analysis-tool.html)
+    <br>
+    [4] [Matplotlib Documentation](https://matplotlib.org/3.3.2/contents.html)
     
+___
+
 ## Detailed Design
 
 1. ### Architecture
